@@ -448,9 +448,7 @@ if [[ $BASEOS == "Linux" ]]; then
         fi
 
        echo -e "${BGreen}Installing Interlace...${Color_Off}"
-       sudo rm -fr /tmp/interlace
-       git clone https://github.com/codingo/Interlace.git /tmp/interlace
-       cd /tmp/interlace && sudo python3 setup.py install
+       sudo pip3 install --break-system-packages git+https://github.com/codingo/Interlace.git
 
     elif [[ $OS == "Fedora" ]]; then
        echo -e "${BGreen}Installing fail2ban mmv bc fzf git python3-pip curl net-tools unzip util-linux...${Color_Off}"
