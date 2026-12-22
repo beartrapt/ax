@@ -570,9 +570,7 @@ if [[ $BASEOS == "Mac" ]]; then
     fi
 
     echo -e "${BGreen}Installing Interlace...${Color_Off}"
-    sudo rm -fr /tmp/interlace
-    git clone https://github.com/codingo/Interlace.git /tmp/interlace
-    cd /tmp/interlace && sudo python3 setup.py install
+    sudo pip3 install --break-system-packages git+https://github.com/codingo/Interlace.git
 
     echo -e "${BGreen}Installing packer...${Color_Off}"
     brew tap hashicorp/tap
